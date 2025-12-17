@@ -2,7 +2,8 @@
 
 A modern desktop application designed to track cryptocurrency prices in real-time. This project demonstrates how to work with external REST APIs, handle asynchronous programming in Java, and build graphical user interfaces (GUI) using JavaFX.
 
-[Image of a cryptocurrency dashboard application UI with price lists]
+<img width="447" height="626" alt="image" src="https://github.com/user-attachments/assets/e5880134-f23d-456f-aaab-1ea5e24df806" />
+
 
 ## ✨ Features
 
